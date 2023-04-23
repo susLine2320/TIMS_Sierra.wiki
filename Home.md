@@ -1,1 +1,1 @@
-Welcome to the TIMS_Sierra wiki!
+* [設定ファイル仕様]()
